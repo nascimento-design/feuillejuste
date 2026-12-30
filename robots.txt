@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /fichiers-complementaires/
+
+Sitemap: https://nascimento-design.github.io/feuillejuste/sitemap.xml
