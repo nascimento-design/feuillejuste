@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Feuille Juste | Livres pratiques sur Excel avec des feuilles de calcul prêtes à utiliser</title>
+<meta name="description" content="Livres pratiques sur Excel en français clair : Copilot dans Excel, tableaux de bord professionnels, contrôle des stocks, des ventes et des finances personnelles. Chaque livre inclut une feuille de calcul d'entraînement modifiable. Bientôt disponible sur Amazon.">
+<link rel="canonical" href="https://nascimento-design.github.io/feuillejuste/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Feuille Juste | Livres pratiques sur Excel">
+<meta property="og:description" content="Des livres sur Excel en français clair, avec des feuilles de calcul modifiables à utiliser dès le premier jour. Bientôt disponible sur Amazon.">
+<meta property="og:image" content="https://nascimento-design.github.io/feuillejuste/images/copilot-volume1.jpg">
+<link rel="icon" href="images/feuille-juste-logo.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800;900&family=Lato:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--green:#0d3d2b;--green2:#0a2a1e;--green3:#1a5c3e;--yellow:#f5c518;--blue:#2456a6;--ink:#1a1a1a;--mut:#4b5563;--bg:#f9faf7;--line:#e5e7eb}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Lato',sans-serif;color:var(--ink);background:var(--bg);line-height:1.6}
+h1,h2,h3{font-family:'Barlow Condensed',sans-serif;line-height:1.05}
+a{color:inherit}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+header{background:var(--green2);color:#fff;position:sticky;top:0;z-index:50;border-bottom:4px solid var(--blue)}
+.nav{display:flex;align-items:center;gap:14px;padding:12px 0}
+.nav img{width:44px;height:44px;border-radius:10px}
+.brand{font-family:'Barlow Condensed',sans-serif;font-size:30px;font-weight:900;letter-spacing:.5px}
+.brand span{color:var(--yellow)}
+.nav nav{margin-left:auto;display:flex;gap:22px;font-weight:700;font-size:15px}
+.nav nav a{text-decoration:none;opacity:.92}
+.nav nav a:hover{color:var(--yellow)}
+.hero{background:linear-gradient(160deg,var(--green2),var(--green) 60%,var(--green3));color:#fff;padding:64px 0 56px}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center}
+.hero h1{font-size:64px;font-weight:900}
+.hero h1 em{font-style:normal;color:var(--yellow)}
+.hero p{font-size:20px;margin:18px 0 26px;color:#e7f0ea;max-width:34em}
+.btn{display:inline-block;background:var(--yellow);color:var(--green2);font-weight:700;text-decoration:none;padding:14px 26px;border-radius:10px;font-size:17px}
+.btn:hover{filter:brightness(1.06)}
+.btn.ghost{background:transparent;color:#fff;border:2px solid #ffffff66;margin-left:10px}
+.hero-covers{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.hero-covers a{display:block}.hero-covers img{width:100%;border-radius:8px;box-shadow:0 18px 40px #0008;display:block}
+section{padding:64px 0}
+section h2{font-size:44px;font-weight:900;color:var(--green);margin-bottom:10px}
+.lead{color:var(--mut);font-size:18px;max-width:44em;margin-bottom:34px}
+.guide{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+.guide a{background:#fff;border:1px solid var(--line);border-radius:14px;padding:22px;text-decoration:none}
+.guide a:hover{border-color:var(--yellow);box-shadow:0 8px 24px #0001}
+.guide h3{font-size:26px;color:var(--green);margin-bottom:6px}
+.guide p{color:var(--mut)}
+.books{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:24px}
+.book{background:#fff;border:1px solid var(--line);border-top:4px solid var(--blue);border-radius:16px;padding:24px;display:flex;flex-direction:column}
+.book img{width:180px;height:270px;object-fit:cover;margin:0 auto 18px;border-radius:6px;box-shadow:0 10px 26px #0003}
+.book h3{font-size:28px;color:var(--green)}
+.book .sub{color:var(--mut);margin:4px 0 12px}
+.book ul{margin:0 0 18px 18px;color:#374151}
+.price{font-size:20px;font-weight:700;color:var(--green)}
+.ku{color:var(--mut);font-size:14px;margin-bottom:14px}
+.book .btn{text-align:center;margin-top:auto}
+.book .soon-btn{display:block;text-align:center;margin-top:auto;background:#fff;color:var(--green2);border:2px solid var(--blue);font-weight:700;padding:12px 26px;border-radius:10px;font-size:17px}
+.book .tagrow{min-height:34px}
+.tag{display:inline-block;background:var(--blue);color:#fff;font-size:13px;font-weight:700;padding:3px 12px;border-radius:999px}
+.author{display:grid;grid-template-columns:300px 1fr;gap:40px;align-items:start}
+.author img{width:100%;border-radius:16px}
+.author p{margin-bottom:14px;font-size:17px}
+.faq details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:18px 22px;margin-bottom:12px}
+.faq summary{font-weight:700;cursor:pointer;color:var(--green)}
+.faq p{margin-top:10px;color:#374151}
+footer{background:var(--green2);color:#dbe7df;padding:44px 0;border-top:4px solid var(--blue)}
+footer .cols{display:flex;flex-wrap:wrap;gap:28px;justify-content:space-between}
+footer a{color:var(--yellow);text-decoration:none}
+.small{font-size:14px;color:#9db8a9;margin-top:22px}
+#cookie-bar{position:fixed;left:16px;right:16px;bottom:16px;background:#111827;color:#fff;border-radius:14px;padding:18px 22px;display:none;z-index:100;box-shadow:0 18px 40px #0006}
+#cookie-bar p{margin-bottom:12px}
+#cookie-bar button{border:0;border-radius:8px;padding:10px 20px;font-weight:700;cursor:pointer}
+#cookie-accept{background:var(--yellow);color:var(--green2)}
+#cookie-decline{background:transparent;color:#fff;border:1px solid #ffffff66!important;margin-left:8px}
+.book,section{scroll-margin-top:90px}
+@media(max-width:820px){
+body{overflow-x:hidden}
+.hero-grid,.author{grid-template-columns:1fr}
+.hero{padding:34px 0 36px}.hero h1{font-size:40px}.hero p{font-size:18px}
+.nav nav{display:none}
+.hero .btn{display:block;text-align:center;margin:0 0 12px!important}
+.btn{display:block;text-align:center;box-sizing:border-box;margin-left:0!important;margin-bottom:12px}
+section{padding:44px 0}
+}
+</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebSite","name":"Feuille Juste","url":"https://nascimento-design.github.io/feuillejuste/","description":"Livres pratiques sur Excel en français clair, avec des feuilles de calcul d'entraînement modifiables.","author":{"@type":"Person","name":"Luiz Paulo Gonçalves do Nascimento"}}
+</script>
+</head>
+<body>
+<div style="background:#071f16;color:#cfe3d6;text-align:center;font-size:14px;padding:6px 12px">Excel pratique en français clair · Bientôt disponible sur Amazon</div>
+<header><div class="wrap nav">
+<img src="images/feuille-juste-logo.jpg" alt="Logo de Feuille Juste">
+<div class="brand">Feuille<span>Juste</span></div>
+<nav><a href="#guide">Quel livre choisir ?</a><a href="#livres">Livres</a><a href="#auteur">Auteur</a><a href="#questions">Questions fréquentes</a><a href="#livres" style="background:var(--yellow);color:var(--green2);padding:8px 16px;border-radius:8px">Voir les livres</a></nav>
+</div></header>
+
+<div class="hero"><div class="wrap hero-grid">
+<div>
+<h1>Utilisez l'IA et les tableaux de bord pour <em>mieux travailler dans Excel</em></h1>
+<p>Des livres pratiques sur Excel en français clair, pour les étudiants, les professionnels et les petites entreprises. Des explications claires pas à pas, des exercices réels et une feuille de calcul d'entraînement modifiable avec chaque livre.</p>
+<a class="btn" href="#livres">Voir les livres</a><a class="btn ghost" href="#guide">Quel livre devriez-vous choisir ?</a>
+<div style="display:flex;gap:14px;margin-top:26px;flex-wrap:wrap">
+<div style="border:1px solid #ffffff44;border-radius:12px;padding:12px 18px"><strong style="font-size:22px;color:var(--yellow)">8</strong> livres en préparation pour Amazon</div>
+<div style="border:1px solid #ffffff44;border-radius:12px;padding:12px 18px"><strong style="font-size:22px;color:var(--yellow)">.xlsx</strong> feuille modifiable incluse dans chaque titre</div>
+</div>
+</div>
+<div class="hero-covers">
+<a href="#livre-copilot1" title="Excel avec Copilot Volume 1"><img src="images/copilot-volume1.jpg" alt="Couverture d'Excel avec Copilot Volume 1"></a>
+<a href="#livre-copilot2" title="Excel avec Copilot Volume 2"><img src="images/copilot-volume2.jpg" alt="Couverture d'Excel avec Copilot Volume 2"></a>
+<a href="#livre-copilot3" title="Excel avec Copilot Volume 3"><img src="images/copilot-volume3.jpg" alt="Couverture d'Excel avec Copilot Volume 3"></a>
+<a href="#livre-dashboards" title="Tableaux de bord professionnels dans Excel"><img src="images/tableaux-de-bord.jpg" alt="Couverture de Tableaux de bord professionnels dans Excel"></a>
+<a href="#livre-stocks" title="Contrôle des stocks dans Excel"><img src="images/controle-stocks.jpg" alt="Couverture de Contrôle des stocks dans Excel"></a>
+<a href="#livre-ventes" title="Contrôle des ventes dans Excel"><img src="images/controle-ventes.jpg" alt="Couverture de Contrôle des ventes dans Excel"></a>
+<a href="#livre-financier" title="Contrôle financier personnel dans Excel"><img src="images/controle-financier.jpg" alt="Couverture de Contrôle financier personnel dans Excel"></a>
+<a href="#livre-debutants" title="Excel pour débutants"><img src="images/debutants.jpg" alt="Couverture d'Excel pour débutants"></a>
+</div>
+</div></div>
+
+<div style="background:#fff;border-bottom:1px solid var(--line)"><div class="wrap" style="display:flex;gap:26px;flex-wrap:wrap;padding:16px 20px;font-weight:700;color:var(--green)">
+<span>Excel pratique pas à pas</span><span>Français clair, sans jargon inutile</span><span>Feuilles modifiables incluses</span><span>Adapté à Excel en français</span>
+</div></div>
+
+<section id="guide"><div class="wrap">
+<h2>Quel livre devriez-vous choisir ?</h2>
+<p class="lead">Commencez par la tâche qui vous fait perdre le plus de temps.</p>
+<div class="guide">
+<a href="#livre-debutants"><h3>« Je pars de zéro »</h3><p>Excel pour débutants : créez des feuilles de calcul, utilisez des formules et organisez votre routine avec des exercices guidés.</p></a>
+<a href="#livre-copilot1"><h3>« Je veux que l'IA m'aide dans Excel »</h3><p>Commencez avec Excel avec Copilot Volume 1 : premiers pas, bons prompts et tâches réelles.</p></a>
+<a href="#livre-copilot2"><h3>« Je dois analyser et présenter des données »</h3><p>Le Volume 2 entre dans l'analyse de données et la visualisation avec Copilot. Le Volume 3 est fait pour maîtriser les prompts comme un professionnel.</p></a>
+<a href="#livre-dashboards"><h3>« Mes rapports ont l'air désordonnés »</h3><p>Tableaux de bord professionnels dans Excel : transformez des données brutes en un tableau de bord que les gens lisent vraiment.</p></a>
+<a href="#livre-stocks"><h3>« J'ai une petite entreprise »</h3><p>Contrôle des stocks dans Excel, avec alertes automatiques, et Contrôle des ventes dans Excel, avec objectifs, commissions et tableau de bord.</p></a>
+<a href="#livre-financier"><h3>« Je ne sais pas où passe mon argent »</h3><p>Contrôle financier personnel dans Excel : contrôlez vos dépenses, planifiez votre budget et organisez vos dettes.</p></a>
+</div></div></section>
+
+<!--
+  MATÉRIEL GRATUIT (structure préparée, pas encore visible) :
+  Quand le compte MailerLite de Feuille Juste et les feuilles gratuites en français
+  existeront, ajouter ici une section id="materiel" avec des cartes et des boutons
+  jaunes data-open-form="form-..." qui ouvrent une fenêtre centrale avec le
+  formulaire intégré, comme sur les sites frères. Ne publier aucun formulaire
+  avant d'avoir testé le parcours complet : formulaire, e-mail de confirmation
+  en français, livraison et désinscription.
+  Voir README.md, partie « Materiais gratuitos: como ativar ».
+-->
+
+<div style="background:var(--green);color:#fff;text-align:center;padding:34px 20px">
+<p style="font-family:'Barlow Condensed',sans-serif;font-size:34px;font-weight:800;margin:0">Apprenez Excel en pratiquant, pas seulement en lisant.</p>
+<p style="margin:8px 0 0;color:#e7f0ea">Des livres pratiques. Des exercices réels. Des feuilles modifiables. Créez de meilleures feuilles de calcul, des tableaux de bord professionnels et utilisez l'IA pour travailler plus intelligemment dans Excel.</p>
+</div>
+
+<section id="livres" style="background:#fff"><div class="wrap">
+<h2>Choisissez votre livre</h2>
+<p class="lead">Les huit titres sont en préparation finale et arriveront bientôt sur Amazon, aussi pour les lecteurs de Kindle Unlimited. Chaque livre inclut une feuille de calcul d'entraînement modifiable, avec le lien de téléchargement dans le livre, près de la fin. Les prix indiqués sont les prix de lancement prévus sur amazon.fr.</p>
+<div class="books">
+
+<article class="book" id="livre-copilot1">
+<img src="images/copilot-volume1.jpg" alt="Couverture d'Excel avec Copilot Volume 1" loading="lazy">
+<div class="tagrow"><span class="tag">Bientôt disponible</span></div>
+<h3>Excel avec Copilot Volume 1</h3>
+<p class="sub">Comment utiliser Copilot dans Excel, avec des prompts Copilot pour Excel, des formules et des tableaux pour débutants et une feuille de calcul d'entraînement modifiable</p>
+<ul><li>Ce que Copilot peut et ne peut pas faire dans Excel</li><li>Des prompts qui résolvent de vraies tâches de feuille de calcul</li><li>Exercices et feuille d'entraînement modifiable incluse</li></ul>
+<p style="font-style:italic;color:var(--mut);margin-bottom:16px">Choisissez celui-ci si vous débutez avec l'IA dans Excel.</p>
+<p class="price">Prix de lancement prévu : 6,99 €</p>
+<p class="ku">Bientôt sur Amazon et dans Kindle Unlimited</p>
+<span class="soon-btn">Bientôt disponible sur Amazon</span>
+</article>
+
+<article class="book" id="livre-copilot2">
+<img src="images/copilot-volume2.jpg" alt="Couverture d'Excel avec Copilot Volume 2" loading="lazy">
+<div class="tagrow"><span class="tag">Bientôt disponible</span></div>
+<h3>Excel avec Copilot Volume 2</h3>
+<p class="sub">Analyse de données et visualisation avec IA, avec des prompts Copilot pour Excel, des graphiques, des tableaux de bord et une feuille de calcul d'entraînement modifiable</p>
+<ul><li>Nettoyez et organisez des données désordonnées avec Copilot</li><li>Analyse, graphiques et présentation visuelle des données</li><li>Exercices et feuille d'entraînement modifiable incluse</li></ul>
+<p style="font-style:italic;color:var(--mut);margin-bottom:16px">Choisissez celui-ci si vous analysez et présentez des données chaque semaine.</p>
+<p class="price">Prix de lancement prévu : 6,99 €</p>
+<p class="ku">Bientôt sur Amazon et dans Kindle Unlimited</p>
+<span class="soon-btn">Bientôt disponible sur Amazon</span>
+</article>
+
+<article class="book" id="livre-copilot3">
+<img src="images/copilot-volume3.jpg" alt="Couverture d'Excel avec Copilot Volume 3" loading="lazy">
+<div class="tagrow"><span class="tag">Bientôt disponible</span></div>
+<h3>Excel avec Copilot Volume 3</h3>
+<p class="sub">Ingénierie de prompts et maîtrise professionnelle, avec des prompts Copilot pour Excel, automatisation et une feuille de calcul d'entraînement modifiable</p>
+<ul><li>Ingénierie de prompts pour le travail professionnel</li><li>Automatisation et flux complets de bout en bout</li><li>Exercices et feuille d'entraînement modifiable incluse</li></ul>
+<p style="font-style:italic;color:var(--mut);margin-bottom:16px">Choisissez celui-ci si vous voulez que Copilot travaille comme un assistant professionnel.</p>
+<p class="price">Prix de lancement prévu : 6,99 €</p>
+<p class="ku">Bientôt sur Amazon et dans Kindle Unlimited</p>
+<span class="soon-btn">Bientôt disponible sur Amazon</span>
+</article>
+
+<article class="book" id="livre-dashboards">
+<img src="images/tableaux-de-bord.jpg" alt="Couverture de Tableaux de bord professionnels dans Excel" loading="lazy">
+<div class="tagrow"><span class="tag">Bientôt disponible</span></div>
+<h3>Tableaux de bord professionnels dans Excel</h3>
+<p class="sub">Créez des modèles de tableau de bord Excel pour les ventes, la finance, les stocks et le marketing, avec des indicateurs KPI, des graphiques et un classeur modifiable</p>
+<ul><li>Les fondements d'un tableau de bord qui comptent vraiment</li><li>Formules, graphiques et mise en page pas à pas</li><li>Modèles prêts dans le classeur modifiable</li></ul>
+<p style="font-style:italic;color:var(--mut);margin-bottom:16px">Choisissez celui-ci si vos rapports doivent avoir l'air professionnels.</p>
+<p class="price">Prix de lancement prévu : 4,99 €</p>
+<p class="ku">Bientôt sur Amazon et dans Kindle Unlimited</p>
+<span class="soon-btn">Bientôt disponible sur Amazon</span>
+</article>
+
+<article class="book" id="livre-stocks">
+<img src="images/controle-stocks.jpg" alt="Couverture de Contrôle des stocks dans Excel" loading="lazy">
+<div class="tagrow"><span class="tag">Bientôt disponible</span></div>
+<h3>Contrôle des stocks dans Excel</h3>
+<p class="sub">Feuille de calcul complète avec alertes automatiques pour organiser vos produits, enregistrer entrées et sorties et ne jamais manquer ce qui se vend</p>
+<ul><li>Registre des produits et contrôle des entrées et sorties</li><li>Alertes automatiques de stock bas et rapports</li><li>Feuille de contrôle modifiable prête à utiliser</li></ul>
+<p style="font-style:italic;color:var(--mut);margin-bottom:16px">Choisissez celui-ci si le stock s'épuise ou dort sur l'étagère.</p>
+<p class="price">Prix de lancement prévu : 4,99 €</p>
+<p class="ku">Bientôt sur Amazon et dans Kindle Unlimited</p>
+<span class="soon-btn">Bientôt disponible sur Amazon</span>
+</article>
+
+<article class="book" id="livre-ventes">
+<img src="images/controle-ventes.jpg" alt="Couverture de Contrôle des ventes dans Excel" loading="lazy">
+<div class="tagrow"><span class="tag">Bientôt disponible</span></div>
+<h3>Contrôle des ventes dans Excel</h3>
+<p class="sub">Organisez vos ventes, suivez vos objectifs et calculez les commissions de façon pratique, avec registre des ventes, classement et tableau de bord</p>
+<ul><li>Registre des ventes, objectifs et calcul des commissions</li><li>Classement de l'équipe et tableau de bord du mois</li><li>Feuille de contrôle modifiable prête à utiliser</li></ul>
+<p style="font-style:italic;color:var(--mut);margin-bottom:16px">Choisissez celui-ci si vous voulez voir le mois de ventes en un coup d'œil.</p>
+<p class="price">Prix de lancement prévu : 4,99 €</p>
+<p class="ku">Bientôt sur Amazon et dans Kindle Unlimited</p>
+<span class="soon-btn">Bientôt disponible sur Amazon</span>
+</article>
+
+<article class="book" id="livre-financier">
+<img src="images/controle-financier.jpg" alt="Couverture de Contrôle financier personnel dans Excel" loading="lazy">
+<div class="tagrow"><span class="tag">Bientôt disponible</span></div>
+<h3>Contrôle financier personnel dans Excel</h3>
+<p class="sub">Apprenez à contrôler vos dépenses, planifier votre budget et organiser vos dettes avec des feuilles de calcul pratiques</p>
+<ul><li>Registre des mouvements et budget mensuel</li><li>Organisation des dettes et tableau de bord financier</li><li>Feuille d'entraînement modifiable incluse</li></ul>
+<p style="font-style:italic;color:var(--mut);margin-bottom:16px">Choisissez celui-ci si le mois se termine toujours avant l'argent.</p>
+<p class="price">Prix de lancement prévu : 4,99 €</p>
+<p class="ku">Bientôt sur Amazon et dans Kindle Unlimited</p>
+<span class="soon-btn">Bientôt disponible sur Amazon</span>
+</article>
+
+<article class="book" id="livre-debutants">
+<img src="images/debutants.jpg" alt="Couverture d'Excel pour débutants" loading="lazy">
+<div class="tagrow"><span class="tag">Bientôt disponible</span></div>
+<h3>Excel pour débutants</h3>
+<p class="sub">Apprenez à créer des feuilles de calcul, utiliser des formules et organiser votre routine dès zéro</p>
+<ul><li>Premiers pas dans Excel sans peur des cellules</li><li>Formules essentielles avec exercices guidés</li><li>Feuille d'entraînement modifiable incluse</li></ul>
+<p style="font-style:italic;color:var(--mut);margin-bottom:16px">Choisissez celui-ci si Excel vous semble un monstre de cellules et de formules.</p>
+<p class="price">Prix de lancement prévu : 4,99 €</p>
+<p class="ku">Bientôt sur Amazon et dans Kindle Unlimited</p>
+<span class="soon-btn">Bientôt disponible sur Amazon</span>
+</article>
+
+</div>
+</div></section>
+
+<section id="auteur"><div class="wrap">
+<h2>À propos de l'auteur</h2>
+<div class="author">
+<img src="images/author-luiz.jpg" alt="Luiz Paulo Gonçalves do Nascimento" loading="lazy">
+<div>
+<h3 style="font-size:34px;color:var(--green);margin-bottom:12px">Luiz Paulo Gonçalves do Nascimento</h3>
+<p>Luiz est biologiste et auteur de livres pratiques sur Excel, les tableaux de bord, l'automatisation et l'intelligence artificielle au travail. Il utilise les feuilles de calcul dans la recherche scientifique et dans sa routine professionnelle, et il enseigne les outils numériques aux étudiants et aux professionnels.</p>
+<p>Ses livres transforment des sujets techniques en explications claires pas à pas, avec des exercices et une feuille de calcul d'entraînement modifiable, pour appliquer chaque technique à de vraies données au lieu de seulement lire à son sujet.</p>
+<p>Feuille Juste est la maison en français de son catalogue Excel, publié par LPGN Books. Sans promesses miraculeuses et sans langage compliqué : Excel pratique, un problème à la fois.</p>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:14px;margin-top:18px">
+<div style="background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px"><strong style="color:var(--green)">Pas à pas</strong><p style="font-size:15px">Chaque technique dans l'ordre, avec des exercices.</p></div>
+<div style="background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px"><strong style="color:var(--green)">Français clair</strong><p style="font-size:15px">Un langage direct, sans jargon inutile.</p></div>
+<div style="background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px"><strong style="color:var(--green)">Usage réel</strong><p style="font-size:15px">Des feuilles que vous adaptez à vos propres données.</p></div>
+</div>
+</div></div></div></section>
+
+<section id="questions" class="faq" style="background:#fff"><div class="wrap">
+<h2>Questions fréquentes</h2>
+<p class="lead">Des réponses courtes, sans petites lignes piégeuses.</p>
+<details><summary>Quand les livres seront-ils disponibles ?</summary><p>Les huit titres sont en préparation finale et seront publiés bientôt sur Amazon, de façon échelonnée. Cette page sera mise à jour avec le lien de chaque livre dès qu'il sera en vente.</p></details>
+<details><summary>Seront-ils dans Kindle Unlimited ?</summary><p>C'est prévu. Si vous avez Kindle Unlimited, vous pourrez les lire sans coût supplémentaire quand ils seront publiés. Vous pourrez aussi acheter chaque livre séparément sur Amazon.</p></details>
+<details><summary>Qu'est-ce que la feuille de calcul d'entraînement ?</summary><p>Chaque livre inclut une feuille modifiable au format .xlsx avec les modèles, les données et les exercices des chapitres. Le lien direct de téléchargement se trouve dans le livre, près de la fin, pour que seuls les lecteurs le reçoivent.</p></details>
+<details><summary>Ai-je besoin de Microsoft 365 Copilot pour les livres Copilot ?</summary><p>Oui. Les volumes d'Excel avec Copilot utilisent Microsoft 365 Copilot dans Excel, qui est un complément payant de Microsoft. Les livres sur les tableaux de bord, les stocks, les ventes, les finances et les débutants fonctionnent avec Excel habituel.</p></details>
+<details><summary>Quel volume devrais-je lire en premier ?</summary><p>Le Volume 1 pour les premiers pas et les prompts du quotidien, le Volume 2 pour l'analyse et la visualisation, et le Volume 3 pour l'ingénierie de prompts et les flux professionnels. Chaque volume fonctionne aussi séparément.</p></details>
+<details><summary>Les livres sont-ils adaptés à Excel en français ?</summary><p>Oui. Les formules utilisent les noms de fonctions en français, la virgule décimale et le point-virgule comme séparateur, avec des dates au format JJ/MM/AAAA et des montants en euros. La feuille modifiable suit la même configuration.</p></details>
+<details><summary>Pourrai-je lire un extrait avant d'acheter ?</summary><p>Quand chaque livre sera publié, sa page sur Amazon proposera un extrait de lecture, pour que vous puissiez vérifier le style et le niveau avant de décider.</p></details>
+<details><summary>Comment contacter Feuille Juste ?</summary><p>Les canaux de contact de Feuille Juste seront annoncés sur cette page avec le lancement des premiers livres.</p></details>
+</div></section>
+
+<section style="background:var(--green2);color:#fff;text-align:center"><div class="wrap">
+<h2 style="color:#fff">Commencez par ce qui vous aide le plus</h2>
+<p class="lead" style="color:#dbe7df;margin:0 auto 26px">Copilot Volume 1 pour l'IA dans Excel, Tableaux de bord pour des rapports professionnels. Bientôt disponible sur Amazon.</p>
+<a class="btn" href="#livre-copilot1">Voir Copilot Volume 1</a><a class="btn ghost" href="#livres">Voir tous les livres</a>
+</div></section>
+
+<footer><div class="wrap">
+<div class="cols">
+<div><div class="brand">Feuille<span style="color:var(--yellow)">Juste</span></div>
+<p>Des livres pratiques sur Excel avec des feuilles de calcul prêtes à utiliser.</p></div>
+<div><p><a href="#livres">Livres</a></p><p><a href="#auteur">Auteur</a></p><p><a href="#questions">Questions fréquentes</a></p></div>
+<div><p><a href="privacy.html">Confidentialité</a></p><p><a href="#" id="cookie-prefs">Préférences de cookies</a></p></div>
+</div>
+<p class="small">© 2026 Feuille Juste · LPGN Books. Amazon et Kindle Unlimited sont des marques d'Amazon.com, Inc. Les prix indiqués sont les prix de lancement prévus et peuvent varier selon le pays.</p>
+</div></footer>
+
+<div id="cookie-bar" role="dialog" aria-label="Consentement aux cookies">
+<p>Nous utilisons des cookies de mesure pour comprendre quels livres et quelles campagnes amènent des lecteurs ici, seulement si vous acceptez. Sans publicité et sans vente de données. Consultez notre <a href="privacy.html" style="color:var(--yellow)">page de confidentialité</a>.</p>
+<button id="cookie-accept">Accepter</button><button id="cookie-decline">Refuser</button>
+</div>
+
+<script>
+// GA4 Feuille Juste : propriété propre à créer avant la mise en ligne, avec la
+// dimension personnalisée d'événement « book » à enregistrer. Ne jamais
+// réutiliser l'ID d'une autre marque. Tant que GA_ID est vide, aucun
+// analytics ne se charge, même si le visiteur accepte les cookies.
+var GA_ID = 'G-HVL966JRNW';
+function loadGA(){
+  if(!GA_ID) return;
+  var s=document.createElement('script');s.async=true;
+  s.src='https://www.googletagmanager.com/gtag/js?id='+GA_ID;
+  document.head.appendChild(s);
+  window.dataLayer=window.dataLayer||[];
+  window.gtag=function(){dataLayer.push(arguments);};
+  gtag('js',new Date());gtag('config',GA_ID);
+}
+var consent=localStorage.getItem('fj-cookie-consent');
+if(consent==='accepted'){loadGA();}
+else if(!consent){document.getElementById('cookie-bar').style.display='block';}
+document.getElementById('cookie-accept').onclick=function(){
+  localStorage.setItem('fj-cookie-consent','accepted');
+  document.getElementById('cookie-bar').style.display='none';loadGA();
+};
+document.getElementById('cookie-decline').onclick=function(){
+  localStorage.setItem('fj-cookie-consent','declined');
+  document.getElementById('cookie-bar').style.display='none';
+};
+document.getElementById('cookie-prefs').onclick=function(e){e.preventDefault();document.getElementById('cookie-bar').style.display='block';};
+// Clics vers Amazon par livre, en gardant la campagne qui a amené le visiteur.
+// À la publication de chaque livre, remplacer son bouton « Bientôt disponible
+// sur Amazon » par :
+// <a class="btn amazon-link" data-book="copilot1" href="URL_AMAZON" target="_blank" rel="noopener">Voir sur Amazon · 6,99 €</a>
+// Valeurs de data-book : copilot1, copilot2, copilot3, dashboards, stocks,
+// ventes, financier, debutants. L'événement est click_amazon avec le
+// paramètre book.
+document.querySelectorAll('.amazon-link').forEach(function(a){
+  a.addEventListener('click',function(){
+    if(window.gtag){gtag('event','click_amazon',{book:a.dataset.book,link_url:a.href,link_text:a.textContent.trim()});}
+  });
+});
+</script>
+</body>
+</html>
