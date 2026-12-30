@@ -1,0 +1,23 @@
+# Feuille Juste
+
+> Livres pratiques sur Excel en français clair, de Luiz Paulo Gonçalves do Nascimento (LPGN Books), adaptés à Excel en français : fonctions en français, virgule décimale, point-virgule comme séparateur, dates JJ/MM/AAAA et euros. Chaque livre inclut une feuille de calcul d'entraînement modifiable, avec le lien de téléchargement dans le livre, près de la fin. Les huit titres sont en préparation finale : bientôt disponible sur Amazon, avec Kindle Unlimited prévu. Ils ne sont pas encore en vente.
+
+## Livres, bientôt disponible sur Amazon
+
+- Excel avec Copilot Volume 1 : Comment utiliser Copilot dans Excel, avec des prompts Copilot pour Excel, des formules et des tableaux pour débutants et une feuille de calcul d'entraînement modifiable. Prix de lancement prévu : 6,99 euros sur amazon.fr. Premiers pas avec Microsoft 365 Copilot dans Excel, prompts pour des tâches réelles, exercices et feuille d'entraînement.
+- Excel avec Copilot Volume 2 : Analyse de données et visualisation avec IA, avec des prompts Copilot pour Excel, des graphiques, des tableaux de bord et une feuille de calcul d'entraînement modifiable. Prix de lancement prévu : 6,99 euros. Nettoyage de données, analyse et visualisation avec Copilot, exercices et feuille d'entraînement.
+- Excel avec Copilot Volume 3 : Ingénierie de prompts et maîtrise professionnelle, avec des prompts Copilot pour Excel, automatisation et une feuille de calcul d'entraînement modifiable. Prix de lancement prévu : 6,99 euros. Ingénierie de prompts, automatisation et flux professionnels avec Copilot.
+- Tableaux de bord professionnels dans Excel : Créez des modèles de tableau de bord Excel pour les ventes, la finance, les stocks et le marketing, avec des indicateurs KPI, des graphiques et un classeur modifiable. Prix de lancement prévu : 4,99 euros. Fondements, formules, graphiques et modèles prêts.
+- Contrôle des stocks dans Excel : Feuille de calcul complète avec alertes automatiques pour organiser vos produits, enregistrer entrées et sorties et ne jamais manquer ce qui se vend. Prix de lancement prévu : 4,99 euros. Registre des produits, entrées et sorties, alertes de stock bas et rapports.
+- Contrôle des ventes dans Excel : Organisez vos ventes, suivez vos objectifs et calculez les commissions de façon pratique, avec registre des ventes, classement et tableau de bord. Prix de lancement prévu : 4,99 euros.
+- Contrôle financier personnel dans Excel : Apprenez à contrôler vos dépenses, planifier votre budget et organiser vos dettes avec des feuilles de calcul pratiques. Prix de lancement prévu : 4,99 euros.
+- Excel pour débutants : Apprenez à créer des feuilles de calcul, utiliser des formules et organiser votre routine dès zéro. Prix de lancement prévu : 4,99 euros.
+
+## À propos de l'auteur
+
+Luiz Paulo Gonçalves do Nascimento est biologiste, il utilise Excel dans la recherche scientifique et dans son travail professionnel, et il enseigne les outils numériques. Ses livres transforment des sujets techniques en explications claires pas à pas, avec des exercices et des feuilles modifiables.
+
+## Liens
+
+- Site : https://nascimento-design.github.io/feuillejuste/
+- Confidentialité : https://nascimento-design.github.io/feuillejuste/privacy.html
